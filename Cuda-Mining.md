@@ -61,5 +61,5 @@ Once built you should run the miner like this
 
 `./nodecore_pow_cuda -u V8wB8DP56Cs9VrwyrXVsLTQ3e5Ngj5  -o testnet-pool-gpu.veriblock.org:8501 -d 0`
 
-*The Detailed build guide from the Veriblock home github*
+**The Detailed build guide from the Veriblock home github**
 [Veriblock main mining build instructions](https://github.com/monkins1010/nodecore-pow-AMD-cuda-miner#compile_linux)
