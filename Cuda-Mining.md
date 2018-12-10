@@ -42,3 +42,24 @@ Where:
 Simply double click the run.bat then you will see this:
 
 ![](https://i.ibb.co/YWnhcMf/successveriblk.png)
+
+### Linux mining
+
+If you have a mining rig that runs linux and you have the Nvidia SDK 8.0 ++ you can compile and run the veriblock with the following:
+
+`git clone https://github.com/monkins1010/nodecore-pow-AMD-cuda-miner.git`
+
+You may need to edit the `build.sh` file and change the default nvcc location , mine is at `/usr/bin/nvcc`
+
+Next allow your computer to run the build .sh by typing
+
+`chmod a+x build.sh`
+Then
+`./build.sh`
+
+Once built you should run the miner like this
+
+`./nodecore_pow_cuda -u V8wB8DP56Cs9VrwyrXVsLTQ3e5Ngj5  -o testnet-pool-gpu.veriblock.org:8501 -d 0`
+
+
+[Veriblock main mining build instructions](https://github.com/monkins1010/nodecore-pow-AMD-cuda-miner#compile_linux)
